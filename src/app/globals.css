@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0c0c0c;
+  color: #f3ede2;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #c5a880;
+  color: #0c0c0c;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2722;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c5a880;
+}
+
+.luxury-gradient-text {
+  background: linear-gradient(135deg, #FAF7F2 0%, #E3D3BA 50%, #C5A880 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(197, 168, 128, 0.25);
+  box-shadow: 0 0 25px rgba(197, 168, 128, 0.08);
+}
+
+.gold-border-glow:hover {
+  border-color: rgba(197, 168, 128, 0.6);
+  box-shadow: 0 0 35px rgba(197, 168, 128, 0.18);
+}
+
+
+/* Hide developer badges / Next.js indicators */
+nextjs-portal, 
+[data-nextjs-toast], 
+#__next-build-watcher,
+[data-next-badge] {
+  display: none !important;
+}
