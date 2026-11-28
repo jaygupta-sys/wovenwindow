@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
-import { Calendar, PhoneCall, Sparkles, CheckCircle, ArrowRight } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Calendar, PhoneCall, Sparkles, CheckCircle, ArrowRight, X } from 'lucide-react';
 
 interface ConsultationBannerProps {
   isOpenModal?: boolean;
@@ -21,13 +21,24 @@ export default function ConsultationBanner({
     notes: '',
   });
 
+  // Lock background scroll when modal is open
+  useEffect(() => {
+    if (isOpenModal) {
+      const originalOverflow = document.body.style.overflow;
+      document.body.style.overflow = 'hidden';
+      return () => {
+        document.body.style.overflow = originalOverflow;
+      };
+    }
+  }, [isOpenModal]);
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
   };
 
   const content = (
-    <div className="bg-[#14110e] border border-[#2d241a] rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+    <div className="bg-[#14110e] border border-[#2d241a] rounded-3xl p-6 sm:p-10 md:p-12 shadow-2xl relative">
       <div className="absolute top-0 right-0 w-96 h-96 bg-[#c5a880]/5 rounded-full blur-3xl pointer-events-none" />
 
       {submitted ? (
@@ -59,7 +70,7 @@ export default function ConsultationBanner({
               <Sparkles className="w-3.5 h-3.5" />
               <span>Personalized Atelier Service</span>
             </div>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#faf7f2] font-normal tracking-wide">
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#faf7f2] font-normal tracking-wide leading-tight">
               Book an In-Home Master Draper Consultation
             </h2>
             <p className="text-sm text-[#b0a190] leading-relaxed">
@@ -86,25 +97,25 @@ export default function ConsultationBanner({
               </a>
             </div>
 
-            <div className="pt-2 flex items-center gap-6 text-xs text-[#d1c4b3]">
+            <div className="pt-2 flex items-center gap-4 sm:gap-6 text-xs text-[#d1c4b3]">
               <div>
-                <strong className="block text-white font-serif text-lg">Zero Charge</strong>
+                <strong className="block text-white font-serif text-base sm:text-lg">Zero Charge</strong>
                 <span>Complimentary visit</span>
               </div>
               <div className="w-[1px] h-8 bg-[#2d251d]" />
               <div>
-                <strong className="block text-white font-serif text-lg">Laser Calibrated</strong>
+                <strong className="block text-white font-serif text-base sm:text-lg">Laser Calibrated</strong>
                 <span>Exact drop & fullness</span>
               </div>
               <div className="w-[1px] h-8 bg-[#2d251d]" />
               <div>
-                <strong className="block text-white font-serif text-lg">Turnkey Hang</strong>
+                <strong className="block text-white font-serif text-base sm:text-lg">Turnkey Hang</strong>
                 <span>Motorized or manual track</span>
               </div>
             </div>
           </div>
 
-          <div className="lg:col-span-6 bg-[#1a1511] border border-[#33291e] rounded-2xl p-6 sm:p-8">
+          <div className="lg:col-span-6 bg-[#1a1511] border border-[#33291e] rounded-2xl p-5 sm:p-7">
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
@@ -187,13 +198,22 @@ export default function ConsultationBanner({
 
   if (isOpenModal) {
     return (
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fade-in">
-        <div className="relative w-full max-w-4xl">
+      <div 
+        className="fixed inset-0 z-[9999] flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-md overflow-y-auto animate-fade-in"
+        onClick={onCloseModal}
+      >
+        <div 
+          className="relative w-full max-w-4xl my-auto max-h-[92vh] overflow-y-auto rounded-3xl"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* Close button inside and floating */}
           <button
             onClick={onCloseModal}
-            className="absolute -top-12 right-0 text-white/80 hover:text-white text-sm uppercase tracking-widest"
+            className="absolute top-4 right-4 z-10 p-2 rounded-full bg-black/60 hover:bg-black/90 text-white/80 hover:text-white border border-white/10 transition-all flex items-center gap-1.5 text-xs uppercase tracking-wider px-3"
+            aria-label="Close Modal"
           >
-            ✕ Close
+            <X className="w-4 h-4" />
+            <span className="hidden sm:inline">Close</span>
           </button>
           {content}
         </div>

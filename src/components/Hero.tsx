@@ -136,21 +136,31 @@ export default function Hero({ onSelectCategory }: HeroProps) {
         </div>
       </div>
 
-      {/* Floating WhatsApp Action Button (like in Sarom reference image) */}
+      {/* Floating WhatsApp Action Button */}
       <a
         href="https://wa.me/919914893166?text=Hi%20Woven%20Window,%20I%20would%20like%20to%20book%20a%20consultation%20and%20explore%20fabrics"
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-50 w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 group"
+        className="fixed bottom-6 right-6 z-40 flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white shadow-2xl transition-all duration-300 hover:scale-105 group border border-white/20"
         title="Chat on WhatsApp (+91 99148 93166)"
         aria-label="WhatsApp"
       >
-        <svg
-          className="w-7 h-7 fill-white"
-          viewBox="0 0 24 24"
-        >
-          <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.06-2.18-.553-1.614-.666-2.613-2.316-2.694-2.424-.08-.108-.655-.873-.655-1.666 0-.793.414-1.183.56-1.341.146-.157.32-.198.428-.198.106 0 .213.002.305.007.098.005.228-.037.356.27.13.313.447 1.09.486 1.17.04.08.067.174.013.281-.053.107-.08.174-.16.267-.08.093-.17.208-.242.279-.08.08-.163.167-.07.327.093.16.413.682.887 1.103.61.542 1.124.71 1.284.79.16.08.254.067.348-.04.094-.108.4-.467.507-.627.107-.16.214-.134.36-.08.147.053.934.441 1.094.521.16.08.267.12.307.187.04.067.04.387-.104.792z"/>
-        </svg>
+        <div className="relative flex items-center justify-center">
+          <svg
+            className="w-7 h-7 fill-white"
+            viewBox="0 0 24 24"
+          >
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.694.06-2.18-.553-1.614-.666-2.613-2.316-2.694-2.424-.08-.108-.655-.873-.655-1.666 0-.793.414-1.183.56-1.341.146-.157.32-.198.428-.198.106 0 .213.002.305.007.098.005.228-.037.356.27.13.313.447 1.09.486 1.17.04.08.067.174.013.281-.053.107-.08.174-.16.267-.08.093-.17.208-.242.279-.08.08-.163.167-.07.327.093.16.413.682.887 1.103.61.542 1.124.71 1.284.79.16.08.254.067.348-.04.094-.108.4-.467.507-.627.107-.16.214-.134.36-.08.147.053.934.441 1.094.521.16.08.267.12.307.187.04.067.04.387-.104.792z"/>
+          </svg>
+          <span className="absolute -top-1 -right-1 flex h-2.5 w-2.5">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-white"></span>
+          </span>
+        </div>
+        <div className="hidden sm:flex flex-col text-left">
+          <span className="text-[10px] uppercase tracking-wider font-semibold opacity-90 leading-none">Chat With Us</span>
+          <span className="text-xs font-bold leading-tight mt-0.5">+91 99148 93166</span>
+        </div>
       </a>
     </section>
   );
