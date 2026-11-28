@@ -16,7 +16,7 @@ export interface AtmosphereItem {
   headline?: string;
 }
 
-// 1. CURTAINS (100% Curtains & Drapes like Sarom's Artemis & Gravia)
+// 1. CURTAINS (Ultra-High-End Floor-to-Ceiling Luxury Drapes & Light-Filtering Sheers)
 const CURTAINS_ITEMS: AtmosphereItem[] = [
   {
     id: 'curtain-artemis',
@@ -26,29 +26,29 @@ const CURTAINS_ITEMS: AtmosphereItem[] = [
     subtitle: 'Wider Width Open Sheer Weave',
     headline: 'Introducing,\nARTEMIS',
     thumbnail: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '01'
   },
   {
     id: 'curtain-bravia',
     name: 'BRAVIA',
     category: 'curtains',
-    tag: '• LINEN DRAPERY',
-    subtitle: 'Floor-to-Ceiling Ripple Drop',
+    tag: '• BELGIAN LINEN',
+    subtitle: 'Floor-to-Ceiling Ripple Wave',
     headline: 'Introducing,\nBRAVIA',
-    thumbnail: '/reel-window-luxury.jpg',
-    featuredImage: '/reel-window-luxury.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '02'
   },
   {
     id: 'curtain-gravia',
     name: 'GRAVIA',
     category: 'curtains',
-    tag: '• JACQUARD DRAPE',
-    subtitle: 'Fine Spring Jacquard & Sheers',
+    tag: '• TEXTURED JACQUARD',
+    subtitle: 'Warm Architectural Light Diffusion',
     headline: 'Introducing,\nGRAVIA',
-    thumbnail: '/reel-jalandhar-sheers.jpg',
-    featuredImage: '/reel-jalandhar-sheers.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '03'
   },
   {
@@ -56,26 +56,26 @@ const CURTAINS_ITEMS: AtmosphereItem[] = [
     name: 'AURA SILK',
     category: 'curtains',
     tag: '• RAW SILK SHEER',
-    subtitle: 'Diffuse Architectural Daylight',
+    subtitle: 'Lustrous Dual Pinch Pleats',
     headline: 'Introducing,\nAURA SILK',
-    thumbnail: '/reel-jalandhar-enhanced.jpg',
-    featuredImage: '/reel-jalandhar-enhanced.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '04'
   },
   {
     id: 'curtain-nordic',
     name: 'NORDIC BLACKOUT',
     category: 'curtains',
-    tag: '• ACOUSTIC LINEN',
-    subtitle: 'Sound Softening Pinch Pleats',
+    tag: '• ACOUSTIC VELVET',
+    subtitle: 'Sound Softening Architectural Drapery',
     headline: 'Introducing,\nNORDIC',
-    thumbnail: '/story-fabric-texture.jpg',
-    featuredImage: '/story-fabric-texture.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '05'
   }
 ];
 
-// 2. UPHOLSTERY (100% Sofas, Daybeds & Seating Couture)
+// 2. UPHOLSTERY (Ultra-Luxury Sofas, Accent Chairs & Bespoke Seating)
 const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
   {
     id: 'upholstery-amy',
@@ -85,7 +85,7 @@ const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
     subtitle: 'Sculptural Daybed & Modern Lounge',
     headline: 'Introducing,\nAMY',
     thumbnail: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '01'
   },
   {
@@ -93,10 +93,10 @@ const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
     name: 'HESTIA',
     category: 'upholstery',
     tag: '• HEAVY BOUCLÉ',
-    subtitle: 'Architectural Seating Weave',
+    subtitle: 'Sculptural Curved Lounge Chair',
     headline: 'Introducing,\nHESTIA',
-    thumbnail: '/grid-chair.jpg',
-    featuredImage: '/grid-chair.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '02'
   },
   {
@@ -104,10 +104,10 @@ const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
     name: 'SIENA',
     category: 'upholstery',
     tag: '• VEGAN SUEDE',
-    subtitle: 'Heavy Ottoman & Sectional Fabric',
+    subtitle: 'Minimalist Modular Sectional Sofa',
     headline: 'Introducing,\nSIENA',
-    thumbnail: '/grid-ottoman.jpg',
-    featuredImage: '/grid-ottoman.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '03'
   },
   {
@@ -115,10 +115,10 @@ const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
     name: 'TERRA',
     category: 'upholstery',
     tag: '• WOVEN JACQUARD',
-    subtitle: 'Curated Accent Pillows & Cushions',
+    subtitle: 'Bespoke Accent Cushions & Benches',
     headline: 'Introducing,\nTERRA',
-    thumbnail: '/grid-cushions.jpg',
-    featuredImage: '/grid-cushions.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '04'
   },
   {
@@ -126,15 +126,15 @@ const UPHOLSTERY_ITEMS: AtmosphereItem[] = [
     name: 'VERONA',
     category: 'upholstery',
     tag: '• 100K MARTINDALE',
-    subtitle: 'Commercial Grade Structured Tweed',
+    subtitle: 'Commercial Grade Structured Tweed Chair',
     headline: 'Introducing,\nVERONA',
-    thumbnail: '/grid-tweed.jpg',
-    featuredImage: '/grid-tweed.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '05'
   }
 ];
 
-// 3. BEDSHEETS (100% Bedsheets, Egyptian Cotton & Bedding Couture)
+// 3. BEDSHEETS (Architectural 5-Star Hotel Bedding & Heirloom Combed Linens)
 const BEDSHEETS_ITEMS: AtmosphereItem[] = [
   {
     id: 'bedsheet-bare',
@@ -144,7 +144,7 @@ const BEDSHEETS_ITEMS: AtmosphereItem[] = [
     subtitle: 'Heirloom Combed Weave 800TC',
     headline: 'Introducing,\nBARE EARTH',
     thumbnail: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '01'
   },
   {
@@ -154,8 +154,8 @@ const BEDSHEETS_ITEMS: AtmosphereItem[] = [
     tag: '• PURE FRENCH LINEN',
     subtitle: 'Stonewashed Relaxed Duvet Sets',
     headline: 'Introducing,\nPORTO',
-    thumbnail: '/grid-bedding.jpg',
-    featuredImage: '/grid-bedding.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '02'
   },
   {
@@ -163,10 +163,10 @@ const BEDSHEETS_ITEMS: AtmosphereItem[] = [
     name: 'IVORY SATEEN',
     category: 'bedsheets',
     tag: '• SILK SATEEN 1000TC',
-    subtitle: 'Liquid Lustre Hotel Finish',
+    subtitle: 'Liquid Lustre 5-Star Hotel Suite Weave',
     headline: 'Introducing,\nIVORY',
-    thumbnail: '/first.jpeg',
-    featuredImage: '/first.jpeg',
+    thumbnail: 'https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '03'
   },
   {
@@ -174,10 +174,10 @@ const BEDSHEETS_ITEMS: AtmosphereItem[] = [
     name: 'CRISP PERCALE',
     category: 'bedsheets',
     tag: '• ORGANIC PERCALE',
-    subtitle: 'Cool Matte Breathable Weave',
+    subtitle: 'Cool Matte Breathable Bedding Weave',
     headline: 'Introducing,\nPERCALE',
-    thumbnail: '/third.jpeg',
-    featuredImage: '/third.jpeg',
+    thumbnail: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '04'
   },
   {
@@ -185,15 +185,15 @@ const BEDSHEETS_ITEMS: AtmosphereItem[] = [
     name: 'VALIANT DUVET',
     category: 'bedsheets',
     tag: '• ARCHITECTURAL BEDDING',
-    subtitle: 'Pure Restorative Layering',
+    subtitle: 'Pure Restorative Layering & Throw Pillows',
     headline: 'Introducing,\nVALIANT',
-    thumbnail: '/fourth.jpeg',
-    featuredImage: '/fourth.jpeg',
+    thumbnail: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '05'
   }
 ];
 
-// 4. ALL (Curated combination: 1st Curtains, 2nd Sofa/Upholstery, 3rd Bedsheets, 4th Bouclé Chair, 5th Drapery)
+// 4. ALL (Curated combination: 1st Artemis Sheer, 2nd Amy Velvet Sofa, 3rd Bare Earth Bedding, 4th Hestia Curved Chair, 5th Bravia Drapery)
 const ALL_ITEMS: AtmosphereItem[] = [
   {
     id: 'all-curtains-1',
@@ -203,18 +203,18 @@ const ALL_ITEMS: AtmosphereItem[] = [
     subtitle: 'Wider Width Open Sheer Weave',
     headline: 'Introducing,\nARTEMIS',
     thumbnail: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '01'
   },
   {
     id: 'all-upholstery-1',
     name: 'AMY',
     category: 'upholstery',
-    tag: '• VELVET LOUNGE',
-    subtitle: 'Sculptural Daybed & Lounge',
+    tag: '• ROYAL VELVET',
+    subtitle: 'Sculptural Daybed & Modern Lounge',
     headline: 'Introducing,\nAMY',
     thumbnail: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '02'
   },
   {
@@ -225,29 +225,29 @@ const ALL_ITEMS: AtmosphereItem[] = [
     subtitle: 'Heirloom Combed Weave 800TC',
     headline: 'Introducing,\nBARE EARTH',
     thumbnail: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=85',
-    featuredImage: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '03'
   },
   {
     id: 'all-chair-1',
     name: 'HESTIA',
     category: 'upholstery',
-    tag: '• BOUCLÉ ARMCHAIR',
-    subtitle: 'Tactile Accent Seating Couture',
+    tag: '• HEAVY BOUCLÉ',
+    subtitle: 'Sculptural Curved Lounge Chair',
     headline: 'Introducing,\nHESTIA',
-    thumbnail: '/grid-chair.jpg',
-    featuredImage: '/grid-chair.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '04'
   },
   {
     id: 'all-curtain-2',
     name: 'BRAVIA',
     category: 'curtains',
-    tag: '• LINEN DRAPERY',
-    subtitle: 'Floor-to-Ceiling Ripple Drop',
+    tag: '• BELGIAN LINEN',
+    subtitle: 'Floor-to-Ceiling Ripple Wave',
     headline: 'Introducing,\nBRAVIA',
-    thumbnail: '/reel-window-luxury.jpg',
-    featuredImage: '/reel-window-luxury.jpg',
+    thumbnail: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=85',
+    featuredImage: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=90',
     numberIndex: '05'
   }
 ];
@@ -311,30 +311,32 @@ export default function AtmosphereSection({ onOpenConsultation }: AtmosphereSect
     };
   });
 
-  // Animation variants for smooth directional slide
+  // Luxury curtain reveal & aperture animation (smooth scale, zoom & shutter opacity)
   const slideVariants: any = {
     enter: (dir: number) => ({
-      x: dir > 0 ? 60 : -60,
       opacity: 0,
-      scale: 0.98,
+      scale: 1.05,
+      filter: 'blur(6px)',
+      x: dir > 0 ? 30 : -30,
     }),
     center: {
-      x: 0,
       opacity: 1,
       scale: 1,
+      filter: 'blur(0px)',
+      x: 0,
       transition: {
-        x: { type: 'spring', stiffness: 260, damping: 28 },
-        opacity: { duration: 0.35, ease: 'easeOut' },
-        scale: { duration: 0.4, ease: 'easeOut' },
+        duration: 0.65,
+        ease: [0.16, 1, 0.3, 1],
       },
     },
     exit: (dir: number) => ({
-      x: dir > 0 ? -60 : 60,
       opacity: 0,
-      scale: 0.98,
+      scale: 0.96,
+      filter: 'blur(4px)',
+      x: dir > 0 ? -30 : 30,
       transition: {
-        x: { type: 'spring', stiffness: 260, damping: 28 },
-        opacity: { duration: 0.25, ease: 'easeIn' },
+        duration: 0.45,
+        ease: [0.7, 0, 0.84, 0],
       },
     }),
   };
